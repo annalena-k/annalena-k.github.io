@@ -29,10 +29,10 @@ If you are interested in my work and have questions or ideas, please reach out v
 * (July 2026) Invited talk at the [2026 Lindau Nobel Laureate Meeting](https://www.mediatheque.lindau-nobel.org/meetings/2026), speakers selected by vote among participants.
 * (March 2026) Invited [talk](https://www.youtube.com/live/EopGKKrtlBM?si=ydlsQmI-ZKQMxRBK) at [Merantix](https://www.merantix-aicampus.com/event/ai4science---ai-for-gravitational-waves), streamed at [Mila](https://mila.quebec/en)
 * (January 2026) Invited talk at [RWTH Aachen](https://www.particle-theory.rwth-aachen.de/cms/Particle-Theory/Das-Institut/Seminare/Musterveranstaltung/~bqdbed/Seminare-WS-25-26/)
-* (January 2025) Invited talk at UC Berkley (remote)
+* (January 2025) Invited talk at UC Berkeley (remote)
 * (December 2024) Spotlight talk at the NeurIPS workshop ["Machine Learning and the Physical Sciences"](https://ml4physicalsciences.github.io/2024/index.html)
 
-You can find a complete overview of of my presentations, posters, and tutorials [here](https://github.com/annalena-k/presentations-posters-and-other-fun-things).
+You can find a complete overview of my presentations, posters, and tutorials [here](https://github.com/annalena-k/presentations-posters-and-other-fun-things).
 
 ### Reviewing
 * NeurIPS Workshop [Machine Learning and the Physical Sciences 2025](https://ml4physicalsciences.github.io/2025/) (3 papers)

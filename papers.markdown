@@ -43,7 +43,7 @@ permalink: /papers/
     [arXiv](https://arxiv.org/abs/2512.02968)
   </span> 
   <span style="border:1px solid #ccc; padding:2px 6px; border-radius:5px; margin-right: 10px; background-color:#f0f0f0; color:#333; font-family:sans-serif;">
-    [Paper](https://journals.aps.org/prl/accepted/10.1103/n3ld-b4wv)
+    [Paper](https://doi.org/10.1103/n3ld-b4wv)
   </span> 
   <span style="border:1px solid #ccc; padding:2px 6px; border-radius:5px; margin-right: 10px; background-color:#f0f0f0; color:#333; font-family:sans-serif;">
     [Blog post](https://is.mpg.de/en/news/decoding-gravitational-waves-with-machine-learning)
@@ -143,7 +143,7 @@ Through my work on DINGO within the LIGO-Virgo-KAGRA collaboration, I have contr
     [arXiv](https://arxiv.org/abs/2605.27224)
 </span>
 
-* **GWTC-5.0: An Introduction to Version 5.0 of the Gravitational-Wave Transient Catalog ** <br>
+* **GWTC-5.0: An Introduction to Version 5.0 of the Gravitational-Wave Transient Catalog** <br>
  <span style="border:1px solid #ccc; padding:2px 6px; border-radius:5px; margin-right: 10px; background-color:#f0f0f0; color:#333; font-family:sans-serif;">
     [arXiv](https://arxiv.org/abs/2605.27223)
 </span>

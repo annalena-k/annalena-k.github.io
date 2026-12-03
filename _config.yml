@@ -46,6 +46,10 @@ theme: minima
 # Excluded items can be processed by explicitly listing the directories or
 # their entries' file path in the `include:` list.
 #
+exclude:
+  - old.markdown
+  - README.md
+
 # exclude:
 #   - .sass-cache/
 #   - .jekyll-cache/
