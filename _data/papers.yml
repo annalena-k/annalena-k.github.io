@@ -14,20 +14,20 @@
   domain: gw
   categories: [sbi]
   title: "Mapping Systematic Biases in Gravitational-Wave Parameter Estimation"
-  authors: "Samuel Clyne, Michael Pürrer, Nihar Gupt, Stephen R. Green, Lorenzo Pompili, Annalena Kofler"
+  authors: "Samuel Clyne, Michael Pürrer, Nihar Gupte, Stephen R. Green, Lorenzo Pompili, Annalena Kofler"
   venues:
     - "Preprint, 2026"
   links:
-    - { label: arXiv, url: "https://arxiv.org/abs/2604.02121" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2612.04523" }
   bibtex: |
     @misc{clyne2026mapping,
-        title         = {Mapping Systematic Biases in Gravitational-Wave Parameter Estimation}, 
-        author        = {Samuel Clyne and Michael Pürrer and Nihar Gupte and Stephen R. Green and Lorenzo Pompili and Annalena Kofler},
-        year          = {2026},
-        eprint        = {2612.04523},
-        archivePrefix = {arXiv},
-        primaryClass  = {gr-qc},
-        url           = {https://arxiv.org/abs/2612.04523}, 
+      title         = {{Mapping Systematic Biases in Gravitational-Wave Parameter Estimation}},
+      author        = {Clyne, Samuel and P{\"u}rrer, Michael and Gupte, Nihar and Green, Stephen R. and Pompili, Lorenzo and Kofler, Annalena},
+      year          = {2026},
+      eprint        = {2612.04523},
+      archivePrefix = {arXiv},
+      primaryClass  = {gr-qc},
+      url           = {https://arxiv.org/abs/2612.04523}
     }
 
 - id: burger2026gradient
