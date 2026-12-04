@@ -1,0 +1,118 @@
+# Talks page, grouped by `group` in the order they appear here (newest first).
+# url:       the talk title links here (event or program page)
+# where/note: Markdown, so links work like [text](url)
+# highlight: true -> shown on a subtle card
+# links:     buttons (Slides, Recording, Tutorial, ...)
+
+- group: "Upcoming"
+  date: "Feb 2027"
+  type: "Invited talk & tutorial"
+  title: "Simulation-based inference for gravitational waves"
+  url: "https://indico.ego-gw.it/event/1206/overview"
+  where: "ET Workshop for Early Career Researchers, Nikhef, Amsterdam"
+
+- group: "2026"
+  date: "Nov 2026"
+  type: "Invited talk"
+  title: "Flexible gravitational-wave parameter estimation with transformers"
+  url: "https://astro.uni-bonn.de/~jdietl/ml_seminar.html"
+  where: "Machine Learning & Astrophysics Seminar, Argelander Institute for Astronomy, University of Bonn (remote)"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2026/20261124_dingo-t1_bonn_print.pdf" }
+
+- group: "2026"
+  date: "Nov 2026"
+  type: "Invited talk"
+  title: "Flexible gravitational-wave parameter estimation with transformers"
+  where: "\"Modern Numerical Methods for Theoretical Physics\" Seminar, Heidelberg"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2026/20261119_dingo-t1_heidelberg_print.pdf" }
+
+- group: "2026"
+  date: "Nov 2026"
+  type: "Panel discussion"
+  highlight: true
+  title: "What might AI4Science look like in 10 years?"
+  url: "https://www.merantix-aicampus.com/event/ai4science-5"
+  where: "[Merantix AI Campus](https://www.merantix-aicampus.com/), Berlin"
+  note: "🎙️ Discussing with [Yoshua Bengio](https://yoshuabengio.org/en), [Iyad Rahwan](https://www.mpib-berlin.mpg.de/staff/iyad-rahwan), [Vincent Stimper](https://vincentstimper.com/), [Patrik Reizinger](https://rpatrik96.github.io/), and others"
+
+- group: "2026"
+  date: "Jul 2026"
+  type: "Selected talk"
+  highlight: true
+  title: "Decoding Gravitational Waves with Machine Learning"
+  url: "https://www.mediatheque.lindau-nobel.org/meetings/2026/programme/42971"
+  where: "[75th Lindau Nobel Laureate Meeting](https://www.mediatheque.lindau-nobel.org/meetings/2026)"
+  note: "🏅 Top 10% of talks, selected by popular vote of the participants based on anonymized abstracts"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2026/20260701_decoding_gws_with_ML_lindau_nobel_laureate_meeting.pdf" }
+
+- group: "2026"
+  date: "Mar 2026"
+  type: "Invited talk"
+  highlight: true
+  title: "AI for Gravitational Waves"
+  url: "https://www.merantix-aicampus.com/event/ai4science---ai-for-gravitational-waves"
+  where: "[Merantix AI Campus](https://www.merantix-aicampus.com), Berlin"
+  note: "📡 Streamed live at [Mila – Quebec Artificial Intelligence Institute](https://mila.quebec/en)"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2026/20260326_ai_for_gravitational_waves_merantix.pdf" }
+    - { label: "Recording ▶", url: "https://youtu.be/EopGKKrtlBM?t=3106" }
+
+- group: "2026"
+  date: "Jan 2026"
+  type: "Invited talk"
+  title: "Neural Posterior Estimation for Gravitational Waves"
+  url: "https://sites.google.com/unimib.it/gwfreeride/home"
+  where: "GWfreeride Workshop, Sexten"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2026/20260127_npe_for_gws_gwfreeride_print.pdf" }
+
+- group: "2026"
+  date: "Jan 2026"
+  type: "Invited talk"
+  title: "Gravitational-wave parameter estimation with DINGO: From current to future detectors"
+  url: "https://www.particle-theory.rwth-aachen.de/cms/Particle-Theory/Das-Institut/Seminare/Musterveranstaltung/~bqdbed/Seminare-WS-25-26/"
+  where: "Particle Theory Seminar, RWTH Aachen"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2026/20260122_rwth_aachen_talk_dingo%2Bet.pdf" }
+
+- group: "2025"
+  date: "Jul 2025"
+  type: "Outreach"
+  title: "Das Flüstern der Raumzeit: Gravitationswellen analysieren mit Maschinellem Lernen"
+  url: "https://uni-tuebingen.de/universitaet/equity/aktuelles-gender/newsfullview-aktuelles/article/soapbox-science-tuebingen/"
+  where: "Soapbox Science, Tübingen"
+  note: "🐦 \"The Whisper of Spacetime\": explaining gravitational waves to passers-by in the city center, on a soapbox"
+
+- group: "2025"
+  date: "Jan 2025"
+  type: "Invited talk"
+  title: "Flow Annealed Importance Sampling Bootstrap meets Differentiable Particle Physics"
+  url: "https://nachmangroup.github.io/index.html"
+  where: "Nachman Group, UC Berkeley (remote)"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2025/20250128_talk_berkley_FAB-meets-diffME.pdf" }
+
+- group: "2024"
+  date: "Dec 2024"
+  type: "Spotlight talk"
+  highlight: true
+  title: "Flow Annealed Importance Sampling Bootstrap meets Differentiable Particle Physics"
+  url: "https://ml4physicalsciences.github.io/2024/index.html"
+  where: "NeurIPS Workshop on Machine Learning and the Physical Sciences, Vancouver"
+  note: "🏆 Spotlight contributed talk (best 2% of submissions)"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2024/20241214_spotlight_presentation_NeurIPS_ML4PS.pdf" }
+    - { label: "Recording ▶", url: "https://neurips.cc/virtual/2024/105793" }
+
+- group: "2024"
+  date: "Sep 2024"
+  type: "Invited lecture & tutorial"
+  title: "Normalizing Flows"
+  url: "https://indico.ph.tum.de/event/7722/"
+  where: "ODSL GenAI Workshop, Munich"
+  links:
+    - { label: Slides, url: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2024/20240913_Lecture_Normalizing_flows_genAI_workshop_munich.pdf" }
+    - { label: Tutorial, url: "https://github.com/odsl-team/genAI-Days" }

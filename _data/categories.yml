@@ -1,0 +1,5 @@
+# Method filter buttons on the Publications page (order = button order).
+- { id: sbi,   label: "Simulation-based inference" }
+- { id: gen,   label: "Generative models & sampling" }
+- { id: diff,  label: "Differentiable simulation & gradients" }
+- { id: trans, label: "Transformers & interpretable DL" }

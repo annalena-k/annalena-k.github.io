@@ -1,0 +1,7 @@
+# Application domains (colored label + bar). Colors are defined in assets/css/site.css.
+gw:  "Gravitational waves"
+pp:  "Particle physics"
+sp:  "Solar physics"
+bio: "Biophysics"
+exo: "Exoplanets"
+rs:  "Remote sensing"

@@ -1,0 +1,37 @@
+{%- assign p = include.paper -%}
+{%- assign authors = p.authors | replace: "Annalena Kofler", "<b>Annalena Kofler</b>" -%}
+<article class="paper" data-domain="{{ p.domain }}" data-cats="{{ p.categories | join: ' ' }}">
+  <span class="domain">{{ site.data.domains[p.domain] }}</span>
+  <h3 class="title">{{ p.title }}</h3>
+  <div class="authors">{{ authors }}</div>
+  {%- for v in p.venues %}
+  <div class="venue">{{ v }}</div>
+  {%- endfor %}
+  {%- if p.award %}
+  <div class="award">{{ p.award }}</div>
+  {%- endif %}
+  <div class="btns">
+    {%- assign order = site.paper_link_order %}
+    {%- for label in order %}
+      {%- if label == "Poster" %}
+        {%- if p.poster %}
+    <button class="btn" type="button" data-poster="{{ p.poster.img | relative_url }}" data-pdf="{{ p.poster.pdf }}" data-title="{{ p.title | escape }}">Poster</button>
+        {%- endif %}
+      {%- else %}
+        {%- assign l = p.links | where: "label", label | first %}
+        {%- if l %}
+    <a class="btn" href="{{ l.url }}">{{ l.label }}</a>
+        {%- endif %}
+      {%- endif %}
+    {%- endfor %}
+    {%- for l in p.links %}
+      {%- unless order contains l.label %}
+    <a class="btn" href="{{ l.url }}">{{ l.label }}</a>
+      {%- endunless %}
+    {%- endfor %}
+    {%- if p.bibtex %}
+    <button class="btn" type="button" data-bibtex="bib-{{ p.id }}" data-title="{{ p.title | escape }}">BibTeX</button>
+    <template id="bib-{{ p.id }}">{{ p.bibtex | strip | xml_escape }}</template>
+    {%- endif %}
+  </div>
+</article>

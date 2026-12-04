@@ -1,0 +1,42 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+description: Publications by Annalena Kofler on simulation-based inference, generative models, differentiable simulation, and transformers, with applications in gravitational waves, astrophysics, particle physics, and biophysics.
+---
+<h1 class="page-title">Publications</h1>
+<p class="page-intro">A complete list can be found on <a href="{{ site.scholar_url }}">Google Scholar</a>.</p>
+
+<div class="filters" id="filters" role="group" aria-label="Filter publications by method">
+  <button class="filter" type="button" data-f="all" aria-pressed="true">All</button>
+  {%- for c in site.data.categories %}
+  <button class="filter" type="button" data-f="{{ c.id }}" aria-pressed="false">{{ c.label }}</button>
+  {%- endfor %}
+</div>
+
+<div class="papers" id="pubs">
+  {%- assign by_year = site.data.papers | group_by: "year" | sort: "name" | reverse %}
+  {%- for y in by_year %}
+  <section class="yblock">
+    <div class="year">{{ y.name }}</div>
+    {%- for p in y.items %}{% include paper.html paper=p %}{% endfor %}
+  </section>
+  {%- endfor %}
+
+  <details class="collab" id="collab">
+    <summary>LIGO-Virgo-KAGRA collaboration papers ({{ site.data.collaboration.size }})</summary>
+    <p class="note">Through my work on DINGO within the LIGO-Virgo-KAGRA collaboration, I contributed to these collaboration papers.</p>
+    {%- for c in site.data.collaboration %}
+    <article class="paper" data-domain="gw">
+      <span class="domain">{{ site.data.domains.gw }}</span>
+      <h3 class="title">{{ c.title }}</h3>
+      <div class="authors">The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration</div>
+      <div class="venue">arXiv:{{ c.arxiv }}, {{ c.year }}</div>
+      <div class="btns">
+        <a class="btn" href="https://arxiv.org/abs/{{ c.arxiv }}">arXiv</a>
+        <a class="btn" href="https://inspirehep.net/api/arxiv/{{ c.arxiv }}?format=bibtex">BibTeX ↗</a>
+      </div>
+    </article>
+    {%- endfor %}
+  </details>
+</div>

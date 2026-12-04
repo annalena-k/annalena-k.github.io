@@ -1,63 +1,56 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
 # Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-
 title: Annalena Kofler
-email: firstname.lastname@tuebingen.mpg.de
-description: >- # this means to ignore newlines until "baseurl:"
-  Annalena Kofler. PhD student in Machine Learning focused on exciting applications in physics. Empirical Inference Department. Max Planck Institute for Intelligent Systems, Tübingen.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-# twitter_username: jekyllrb
-# github_username: jekyllrb
+description: >-
+  Annalena Kofler, PhD student in machine learning at the Max Planck Institute for Intelligent Systems, Tübingen.
+  Deep generative models and simulation-based inference for scientific data analysis.
+url: "https://www.annalenakofler.com"
+baseurl: ""
+lang: en
 
-social_links:
-   linkedin: AnnalenaKofler
-   github: annalena-k
+author: Annalena Kofler
+email: annalena.kofler@tuebingen.mpg.de
 
-show_excerpts: false # set to tue to show excerpts on the homepage
+# Homepage switch: shows "I'm currently open to research internships" in the bio.
+open_to_internships: true
 
-# Build settings
-theme: minima
-# plugins:
-#  - jekyll-feed
+# Visitor statistics: set to your GoatCounter account name (e.g. "annalenakofler")
+# to enable cookie-free statistics. Leave empty to disable.
+goatcounter: ""
 
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
+social:
+  - { icon: email,    label: Email,          url: "mailto:annalena.kofler@tuebingen.mpg.de" }
+  - { icon: github,   label: GitHub,         url: "https://github.com/annalena-k" }
+  - { icon: scholar,  label: Google Scholar, url: "https://scholar.google.com/citations?user=GOCdveAAAAAJ" }
+  - { icon: linkedin, label: LinkedIn,       url: "https://de.linkedin.com/in/annalena-kofler-0baa39190" }
+  - { icon: bluesky,  label: Bluesky,        url: "https://bsky.app/profile/annalenakofler.bsky.social" }
+
+scholar_url: "https://scholar.google.com/citations?user=GOCdveAAAAAJ"
+slides_repo: "https://github.com/annalena-k/presentations-posters-and-other-fun-things"
+
+# Order of the buttons below each paper. Labels not listed here appear after these,
+# BibTeX is always last. "Poster" is the poster preview button.
+paper_link_order: [arXiv, Paper, Workshop, Blog post, Poster, Talk, Code, Data, Networks, Tutorial]
+
+# Number of news items shown before the "Show older news" toggle
+news_shown: 4
+
+# Build settings (no theme: layouts live in _layouts/, styles in assets/css/)
+plugins:
+  - jekyll-feed
+
 exclude:
-  - old.markdown
   - README.md
-
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/
+  # Old pages, replaced by the redesign (kept until they are deleted)
+  - old.markdown
+  - index.markdown
+  - about.markdown
+  - papers.markdown
+  - cv.markdown
+  - assets/photo_website.jpeg
+  - assets/photo_website_new.jpeg
+  - assets/poster_DINGO-T1.jpg
+  - assets/fonts/README.md

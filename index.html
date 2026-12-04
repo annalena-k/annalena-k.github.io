@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<section class="hero">
+  <img class="portrait" src="{{ '/assets/img/portrait.jpg' | relative_url }}" alt="Portrait of Annalena Kofler" width="170" height="170">
+  <div>
+    <h1>Annalena Kofler</h1>
+    <p class="intro">Hi! I am a PhD student in machine learning at the 
+      <a href="https://is.mpg.de">Max Planck Institute for Intelligent Systems</a> in Tübingen, 
+      supervised by <a href="https://is.mpg.de/~bs">Bernhard Schölkopf</a>.</p>
+  </div>
+</section>
+<div class="bio">
+  <p>I develop deep generative models and simulation-based inference methods 
+    to solve challenging scientific problems on real data. My main application is gravitational waves,
+    where I use transformers for flexible parameter estimation. I have also worked on differentiable
+    simulators for particle physics and, together with amazing collaborators, on gradient estimation in
+    biophysics and interpretable deep learning in astrophysics. As a developer of the <a href="https://dingo-gw.readthedocs.io">DINGO</a> package, 
+    I deploy ML models at production scale within the <a href="https://ligo.org/">LIGO Scientific Collaboration</a>.</p>
+  {%- if site.open_to_internships %}
+  <p class="open">I'm currently open to research internships. Feel free to reach out!</p>
+  {%- endif %}
+</div>
+<div class="links">
+  {%- for s in site.social %}
+  <a href="{{ s.url }}">{% include icon.html name=s.icon %}{{ s.label }}</a>
+  {%- endfor %}
+</div>
+
+<h2>News</h2>
+{%- assign shown = site.news_shown | default: 4 %}
+<ul class="news">
+  {%- for n in site.data.news limit: shown %}
+  <li><span class="date">{{ n.date }}</span><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+  {%- endfor %}
+</ul>
+{%- if site.data.news.size > shown %}
+<details class="older">
+  <summary><span class="when-closed">Show older news</span><span class="when-open">Hide older news</span></summary>
+  <ul class="news">
+    {%- for n in site.data.news offset: shown %}
+    <li><span class="date">{{ n.date }}</span><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+    {%- endfor %}
+  </ul>
+</details>
+{%- endif %}
+
+<h2>Selected publications <a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a></h2>
+<div class="papers">
+  {%- assign selected = site.data.papers | where_exp: "p", "p.selected" | sort: "selected" %}
+  {%- for p in selected %}{% include paper.html paper=p %}{% endfor %}
+</div>

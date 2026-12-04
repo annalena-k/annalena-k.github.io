@@ -1,0 +1,48 @@
+---
+layout: default
+title: Talks
+permalink: /talks/
+description: Selected talks, lectures, and tutorials by Annalena Kofler.
+---
+<h1 class="page-title">Talks</h1>
+<p class="page-intro">All slides, posters, and tutorials are available in my <a href="{{ site.slides_repo }}">GitHub repository</a>.</p>
+
+{%- assign groups = site.data.talks | group_by: "group" %}
+{%- for g in groups %}
+<div class="year{% if forloop.first and g.name == 'Upcoming' %} upcoming{% endif %}">{{ g.name }}</div>
+<ul class="list talks">
+  {%- for t in g.items %}
+  <li class="talk{% if t.highlight %} highlight{% endif %}">
+    <span class="date">{{ t.date }}</span>
+    <div>
+      <div class="ttype">{{ t.type }}</div>
+      {%- if t.url %}
+      <a class="ttitle" href="{{ t.url }}">{{ t.title }}</a>
+      {%- else %}
+      <span class="ttitle">{{ t.title }}</span>
+      {%- endif %}
+      <div class="where">{{ t.where | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+      {%- if t.note %}
+      <div class="tnote">{{ t.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+      {%- endif %}
+      {%- if t.links %}
+      <div class="btns">
+        {%- for l in t.links %}<a class="btn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+      </div>
+      {%- endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+{%- endfor %}
+
+<h2>Tutorials</h2>
+<p class="page-intro">Hands-on material I made for colleagues and students, all open source.</p>
+<div class="cards">
+  {%- for t in site.data.tutorials %}
+  <a class="card" href="{{ t.url }}">
+    <span class="cicon" aria-hidden="true">{{ t.icon }}</span>
+    <span><span class="ctitle">{{ t.title }}</span><span class="cdesc">{{ t.desc }}</span></span>
+  </a>
+  {%- endfor %}
+</div>

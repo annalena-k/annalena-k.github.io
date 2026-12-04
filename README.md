@@ -1,5 +1,23 @@
 Personal webpage of Annalena Kofler: [annalenakofler.com](https://www.annalenakofler.com)
 
+## How to update this site
+
+Most content lives in data files, so updates rarely need HTML:
+
+| What | File | How |
+|---|---|---|
+| News | `_data/news.yml` | Add a block at the top (`date`, `text` in Markdown). The first 4 show on the homepage (`news_shown` in `_config.yml`). |
+| Papers | `_data/papers.yml` | Copy a block. Set `domain`, `categories`, `venues`, `links`, optional `poster`, and paste the `bibtex`. `selected: 1/2/3` puts it on the homepage. |
+| Collaboration papers | `_data/collaboration.yml` | Title, arXiv ID, year. BibTeX links to INSPIRE automatically. |
+| Talks | `_data/talks.yml` | Copy a block; `highlight: true` puts it on a card. |
+| Tutorials | `_data/tutorials.yml` | Icon, title, short description, link. |
+| CV | `cv.html` | Edit the list entries directly. |
+| Bio, internship line | `index.html`, `open_to_internships` in `_config.yml` | |
+| Colors, fonts, layout | `assets/css/site.css` | Light/dark colors are CSS variables at the top. |
+| Visitor statistics | `goatcounter` in `_config.yml` | Set your GoatCounter account name to enable. |
+
+Preview locally with `bundle exec jekyll serve` and open http://localhost:4000.
+
 # Tutorial: How to create your own website
 
 Summary: The following tutorial explains “How to create a github website with Jekyll”

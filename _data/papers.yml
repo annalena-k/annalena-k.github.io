@@ -1,0 +1,231 @@
+# Publications, newest first. To add a paper, copy one block and edit it.
+#
+# domain:     gw | pp | sp | bio | exo | rs   (see _data/domains.yml)
+# categories: any of sbi, gen, diff, trans   (see _data/categories.yml)
+# selected:   1, 2, 3 ... -> shown under "Selected publications" on the homepage, in this order
+# venues:     one line per venue (journal first, then workshop)
+# links:      any order; the display order is set by paper_link_order in _config.yml
+# poster:     optional; img = preview image in assets/posters/, pdf = link to the PDF
+# thumbnail:  optional, reserved for later (one key figure per paper)
+# bibtex:     the entry shown in the BibTeX popup
+
+- id: burger2026gradient
+  year: 2026
+  domain: bio
+  categories: [diff]
+  title: "Gradient Estimators for Parameter Inference in Discrete Stochastic Kinetic Models"
+  authors: "Ludwig Burger, Annalena Kofler, Lukas Heinrich, Ulrich Gerland"
+  venues:
+    - "Preprint, 2026"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2604.02121" }
+  bibtex: |
+    @misc{burger2026gradient,
+      title         = {{Gradient estimators for parameter inference in discrete stochastic kinetic models}},
+      author        = {Burger, Ludwig and Kofler, Annalena and Heinrich, Lukas and Gerland, Ulrich},
+      year          = {2026},
+      eprint        = {2604.02121},
+      archivePrefix = {arXiv},
+      primaryClass  = {physics.comp-ph},
+      url           = {https://arxiv.org/abs/2604.02121}
+    }
+
+- id: bauer2026arena
+  year: 2026
+  domain: sp
+  categories: [trans]
+  selected: 3
+  title: "ARENA: Active Region attENtion Aggregation for interpretable solar flare prediction"
+  authors: "Luis Bauer, Annalena Kofler, Andrés Asensio Ramos, Aparna Venkataramanasastry, Valentín Martínez Pillet, Bernhard Schölkopf"
+  venues:
+    - "NeurIPS Workshop on Representations for the Physical Sciences, 2026"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2610.32758" }
+    - { label: Workshop, url: "https://representations-physical-sciences.github.io/workshop-2026/papers/paper-85.html" }
+  bibtex: |
+    @inproceedings{bauer2026arena,
+      title         = {{ARENA: Active Region attENtion Aggregation for interpretable solar flare prediction}},
+      author        = {Bauer, Luis and Kofler, Annalena and Asensio Ramos, Andr{\'e}s and Venkataramanasastry, Aparna and Mart{\'\i}nez Pillet, Valent{\'\i}n and Sch{\"o}lkopf, Bernhard},
+      booktitle     = {Representations for the Physical Sciences Workshop at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026)},
+      year          = {2026},
+      month         = dec,
+      eprint        = {2610.32758},
+      archivePrefix = {arXiv},
+      url           = {https://representations-physical-sciences.github.io/workshop-2026/papers/paper-85.html}
+    }
+
+- id: gupte2026eccentricity
+  year: 2026
+  domain: gw
+  categories: [sbi]
+  title: "Eccentricity constraints disfavor single-single capture in nuclear star clusters as the origin of all LIGO-Virgo-KAGRA binary black holes"
+  authors: "Nihar Gupte, M. Coleman Miller, Rhiannon Udall, Sophie Bini, Alexandre Toubiana, Alessandra Buonanno, Jonathan Gair, Aldo Gamboa, Lorenzo Pompili, Antoni Ramos-Buades, Maximilian Dax, Stephen R. Green, Annalena Kofler, Jakob Macke, Bernhard Schölkopf"
+  venues:
+    - "The Astrophysical Journal, 2026"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2603.29019" }
+    - { label: Paper, url: "https://doi.org/10.3847/1538-4357/ae9479" }
+  bibtex: |
+    @article{gupte2026eccentricity,
+      title         = {{Eccentricity Constraints Disfavor Single--Single Capture in Nuclear Star Clusters as the Origin of all LIGO--Virgo--KAGRA Binary Black Holes}},
+      author        = {Gupte, Nihar and Miller, M. Coleman and Udall, Rhiannon and Bini, Sophie and Toubiana, Alexandre and Buonanno, Alessandra and Gair, Jonathan and Gamboa, Aldo and Pompili, Lorenzo and Ramos-Buades, Antoni and Dax, Maximilian and Green, Stephen R. and Kofler, Annalena and Macke, Jakob and Sch{\"o}lkopf, Bernhard},
+      journal       = {The Astrophysical Journal},
+      year          = {2026},
+      month         = sep,
+      volume        = {1009},
+      number        = {1},
+      pages         = {90},
+      publisher     = {The American Astronomical Society},
+      doi           = {10.3847/1538-4357/ae9479},
+      url           = {https://doi.org/10.3847/1538-4357/ae9479}
+    }
+
+- id: dalcorso2026neural
+  year: 2026
+  domain: rs
+  categories: [sbi]
+  title: "Neural Posterior Estimation of Terrain Parameters from Radar Sounder Data"
+  authors: "Jordy Dal Corso, Annalena Kofler, Marco Cortellazzi, Lorenzo Bruzzone, Bernhard Schölkopf"
+  venues:
+    - "IEEE International Geoscience and Remote Sensing Symposium (IGARSS), 2026"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2605.08179" }
+  poster:
+    img: /assets/posters/poster_radar.jpg
+    pdf: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2026/20260518_poster_radarsounder.pdf"
+  bibtex: |
+    @inproceedings{dalcorso2026neural,
+      title         = {{Neural Posterior Estimation of Terrain Parameters from Radar Sounder Data}},
+      author        = {Dal Corso, Jordy and Kofler, Annalena and Cortellazzi, Marco and Bruzzone, Lorenzo and Sch{\"o}lkopf, Bernhard},
+      booktitle     = {IEEE International Geoscience and Remote Sensing Symposium (IGARSS)},
+      year          = {2026},
+      month         = aug,
+      eprint        = {2605.08179},
+      archivePrefix = {arXiv},
+      url           = {https://arxiv.org/abs/2605.08179}
+    }
+
+- id: kofler2026flexible
+  year: 2026
+  domain: gw
+  categories: [sbi, trans]
+  selected: 1
+  title: "Flexible Gravitational-Wave Parameter Estimation with Transformers"
+  authors: "Annalena Kofler, Maximilian Dax, Stephen R. Green, Jonas Wildberger, Nihar Gupte, Jakob H. Macke, Jonathan Gair, Alessandra Buonanno, Bernhard Schölkopf"
+  venues:
+    - "Physical Review Letters, 2026"
+    - "NeurIPS Workshop on Machine Learning and the Physical Sciences, 2025"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2512.02968" }
+    - { label: Paper, url: "https://doi.org/10.1103/n3ld-b4wv" }
+    - { label: Blog post, url: "https://is.mpg.de/en/news/decoding-gravitational-waves-with-machine-learning" }
+    - { label: Tutorial, url: "https://github.com/dingo-gw/dingo-T1" }
+    - { label: Networks, url: "https://zenodo.org/records/17726076" }
+  poster:
+    img: /assets/posters/poster_dingo-t1.jpg
+    pdf: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2025/20251203_poster_DINGO-T1.pdf"
+  bibtex: |
+    @article{kofler2026flexible,
+      title         = {{Flexible Gravitational-Wave Parameter Estimation with Transformers}},
+      author        = {Kofler, Annalena and Dax, Maximilian and Green, Stephen R. and Wildberger, Jonas and Gupte, Nihar and Macke, Jakob H. and Gair, Jonathan and Buonanno, Alessandra and Sch{\"o}lkopf, Bernhard},
+      journal       = {Physical Review Letters},
+      year          = {2026},
+      month         = jun,
+      volume        = {136},
+      number        = {25},
+      pages         = {251401},
+      publisher     = {American Physical Society},
+      doi           = {10.1103/n3ld-b4wv},
+      url           = {https://doi.org/10.1103/n3ld-b4wv}
+    }
+
+- id: santoliquido2025fast
+  year: 2025
+  domain: gw
+  categories: [sbi]
+  title: "Fast and accurate parameter estimation of high-redshift sources with the Einstein Telescope"
+  authors: "Filippo Santoliquido, Jacopo Tissino, Ulyana Dupletsa, Marica Branchesi, Jan Harms, Manuel Arca Sedda, Maximilian Dax, Annalena Kofler, Stephen R. Green, Nihar Gupte, Isobel M. Romero-Shaw, Emanuele Berti"
+  venues:
+    - "Physical Review D, 2025"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2504.21087" }
+    - { label: Paper, url: "https://doi.org/10.1103/wf1k-p5cl" }
+  bibtex: |
+    @article{santoliquido2025fast,
+      title         = {{Fast and accurate parameter estimation of high-redshift sources with the Einstein Telescope}},
+      author        = {Santoliquido, Filippo and Tissino, Jacopo and Dupletsa, Ulyana and Branchesi, Marica and Harms, Jan and Arca Sedda, Manuel and Dax, Maximilian and Kofler, Annalena and Green, Stephen R. and Gupte, Nihar and Romero-Shaw, Isobel M. and Berti, Emanuele},
+      journal       = {Physical Review D},
+      year          = {2025},
+      month         = nov,
+      volume        = {112},
+      number        = {10},
+      pages         = {103015},
+      publisher     = {American Physical Society},
+      doi           = {10.1103/wf1k-p5cl},
+      url           = {https://doi.org/10.1103/wf1k-p5cl}
+    }
+
+- id: kofler2025flow
+  year: 2025
+  domain: pp
+  categories: [gen, diff]
+  selected: 2
+  title: "Flow Annealed Importance Sampling Bootstrap meets Differentiable Particle Physics"
+  authors: "Annalena Kofler, Vincent Stimper, Mikhail Mikhasenko, Michael Kagan, Lukas Heinrich"
+  venues:
+    - "Machine Learning: Science and Technology, 2025"
+    - "NeurIPS Workshop on Machine Learning and the Physical Sciences, 2024"
+  award: "🏆 Spotlight contributed talk (best 2%)"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2411.16234" }
+    - { label: Paper, url: "https://doi.org/10.1088/2632-2153/addbc1" }
+    - { label: Code, url: "https://github.com/annalena-k/FAB-meets-diffME" }
+    - { label: Data, url: "https://doi.org/10.17617/3.UZ786R" }
+    - { label: Talk, url: "https://neurips.cc/virtual/2024/105793" }
+  poster:
+    img: /assets/posters/poster_fab.jpg
+    pdf: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2024/20241214_poster_NeurIPS_ML4PS.pdf"
+  bibtex: |
+    @article{kofler2025flow,
+      title         = {{Flow annealed importance sampling bootstrap meets differentiable particle physics}},
+      author        = {Kofler, Annalena and Stimper, Vincent and Mikhasenko, Mikhail and Kagan, Michael and Heinrich, Lukas},
+      journal       = {Machine Learning: Science and Technology},
+      year          = {2025},
+      month         = jun,
+      volume        = {6},
+      number        = {2},
+      pages         = {025061},
+      publisher     = {IOP Publishing},
+      doi           = {10.1088/2632-2153/addbc1},
+      url           = {https://doi.org/10.1088/2632-2153/addbc1}
+    }
+
+- id: gebhard2025flow
+  year: 2025
+  domain: exo
+  categories: [sbi, gen]
+  title: "Flow Matching for Atmospheric Retrieval of Exoplanets: Where Reliability meets Adaptive Noise Levels"
+  authors: "Timothy D. Gebhard, Jonas Wildberger, Maximilian Dax, Annalena Kofler, Daniel Angerhausen, Sascha P. Quanz, Bernhard Schölkopf"
+  venues:
+    - "Astronomy & Astrophysics, 2025"
+  links:
+    - { label: arXiv, url: "https://arxiv.org/abs/2410.21477" }
+    - { label: Paper, url: "https://doi.org/10.1051/0004-6361/202451861" }
+    - { label: Code, url: "https://github.com/timothygebhard/fm4ar" }
+    - { label: Data, url: "https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.LYSSVN" }
+  poster:
+    img: /assets/posters/poster_fm4ar.jpg
+    pdf: "https://github.com/annalena-k/presentations-posters-and-other-fun-things/blob/main/2025/20250114_poster_fm4ar.pdf"
+  bibtex: |
+    @article{gebhard2025flow,
+      title         = {{Flow matching for atmospheric retrieval of exoplanets: Where reliability meets adaptive noise levels}},
+      author        = {Gebhard, Timothy D. and Wildberger, Jonas and Dax, Maximilian and Kofler, Annalena and Angerhausen, Daniel and Quanz, Sascha P. and Sch{\"o}lkopf, Bernhard},
+      journal       = {Astronomy \& Astrophysics},
+      year          = {2025},
+      month         = jan,
+      volume        = {693},
+      pages         = {A42},
+      publisher     = {EDP Sciences},
+      doi           = {10.1051/0004-6361/202451861},
+      url           = {https://doi.org/10.1051/0004-6361/202451861}
+    }
