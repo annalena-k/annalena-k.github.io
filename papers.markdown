@@ -18,7 +18,7 @@ permalink: /papers/
     [arXiv](https://arxiv.org/abs/2610.32758)
   </span>
 * **Eccentricity constraints disfavor single-single capture in nuclear star clusters as the origin of all LIGO-Virgo-KAGRA binary black holes** <br>
-    Nihar Gupte, M. Coleman Miller, Rhiannon Udall, Sophie Bini, Alessandra Buonanno, Jonathan Gair, Aldo Gamboa, Lorenzo Pompili, Antoni Ramos-Buades, Maximilian Dax, Stephen R. Green, **Annalena Kofler**, Jakob Macke, Bernhard Schölkopf<br>
+    Nihar Gupte, M. Coleman Miller, Rhiannon Udall, Sophie Bini, Alexandre Toubiana, Alessandra Buonanno, Jonathan Gair, Aldo Gamboa, Lorenzo Pompili, Antoni Ramos-Buades, Maximilian Dax, Stephen R. Green, **Annalena Kofler**, Jakob Macke, Bernhard Schölkopf<br>
     Published at The Astrophysical Journal, September 2026 <br>
   <span style="border:1px solid #ccc; padding:2px 6px; border-radius:5px; margin-right: 10px; background-color:#f0f0f0; color:#333; font-family:sans-serif;">
     [arXiv](https://arxiv.org/abs/2603.29019)
@@ -69,7 +69,7 @@ permalink: /papers/
     [Paper](https://journals.aps.org/prd/abstract/10.1103/wf1k-p5cl)
   </span> 
 * **Flow Annealed Importance Sampling Bootstrap meets Differentiable Particle Physics** <br>
-    **Annalena Kofler**, Vincent Stimper, Mikhail Mikhailenko, Michael Kagan, Lukas Heinrich <br>
+    **Annalena Kofler**, Vincent Stimper, Mikhail Mikhasenko, Michael Kagan, Lukas Heinrich <br>
     _Machine Learning: Science and Technology, Focus on ML and the Physical Sciences_, May 2025 <br>
   <span style="border:1px solid #ccc; padding:2px 6px; border-radius:5px; margin-right: 10px; background-color:#f0f0f0; color:#333; font-family:sans-serif;">
     [Paper](https://iopscience.iop.org/article/10.1088/2632-2153/addbc1)
@@ -110,7 +110,7 @@ permalink: /papers/
 
 # 2024
 * **Flow Annealed Importance Sampling Bootstrap meets Differentiable Particle Physics** <br>
-    **Annalena Kofler**, Vincent Stimper, Mikhail Mikhailenko, Michael Kagan, Lukas Heinrich <br>
+    **Annalena Kofler**, Vincent Stimper, Mikhail Mikhasenko, Michael Kagan, Lukas Heinrich <br>
     Accepted at _[Machine Learning and the Physical Sciences Workshop](https://ml4physicalsciences.github.io/2024/index.html), NeurIPS 2024_ <br>
     🏆 Selected for a spotlight contributed talk (best 2%) <br>
   <span style="border:1px solid #ccc; padding:2px 6px; border-radius:5px; margin-right: 10px; background-color:#f0f0f0; color:#333; font-family:sans-serif;">
