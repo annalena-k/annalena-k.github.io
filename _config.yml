@@ -15,7 +15,7 @@ open_to_internships: true
 
 # Visitor statistics: set to your GoatCounter account name (e.g. "annalenakofler")
 # to enable cookie-free statistics. Leave empty to disable.
-goatcounter: ""
+goatcounter: "eulanne"
 
 social:
   - { icon: email,    label: Email,          url: "mailto:annalena.kofler@tuebingen.mpg.de" }
@@ -44,13 +44,4 @@ exclude:
   - Gemfile.lock
   - vendor/
   - .bundle/
-  # Old pages, replaced by the redesign (kept until they are deleted)
-  - old.markdown
-  - index.markdown
-  - about.markdown
-  - papers.markdown
-  - cv.markdown
-  - assets/photo_website.jpeg
-  - assets/photo_website_new.jpeg
-  - assets/poster_DINGO-T1.jpg
   - assets/fonts/README.md
